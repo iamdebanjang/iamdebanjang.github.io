@@ -1,15 +1,15 @@
 # Basic Information 
 title: Debanjan Goswami
-position: Doctoral Researcher
-affiliation: Florida State University
-affiliation_link: https://www.fsu.edu/
-affiliation_logo: ./assets/img/FSU.svg
-email: dgoswami (at) fsu.edu
+position: Assistant Professor of Computer Science
+affiliation: Prairie View A&M University
+affiliation_link: https://www.pvamu.edu/
+affiliation_logo: ./assets/img/PVAMU.svg
+# email: Add your current professional email address here
 
 # Search Engine Optimization (SEO)
 keywords: debanjan goswami, goswami debanjan, debanjangoswami, goswamidebanjan, debanjan, goswami
 canonical: https://debanjangoswami.com
-description: Debanjan Goswami is a doctoral student in Computer Science at the Florida State University. His research lies in Computer Vision, Language Models, and Active Learning.
+description: Debanjan Goswami is an Assistant Professor of Computer Science at Prairie View A&M University. His research focuses on computer vision, multimodal learning, active learning, and medical image analysis.
 
 # The option is used to enable the Illinois template.
 enable_hopkins_logo: false
