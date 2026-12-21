@@ -1,6 +1,6 @@
 /* Add a black background color to the top navigation */
 .topnav {
-    background-color: #800000;
+    background-color: #582C83;
     overflow: hidden;
 	  position:fixed;
 	  z-index:999;
@@ -197,3 +197,12 @@
         margin-right:0;
       }
    }
+
+/* PVAMU wordmark sizing and alignment. */
+.topnav .affiliation-logo {
+  width: 112px;
+  height: auto;
+  margin-top: 7px;
+  margin-bottom: 3px;
+  vertical-align: middle;
+}
